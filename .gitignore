@@ -1,0 +1,50 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+backend/venv/
+backend/.venv/
+backend/env/
+venv/
+.venv/
+env/
+
+# ── Django ───────────────────────────────────────────────────────────────────
+backend/.env
+backend/db.sqlite3
+backend/media/answers/
+backend/media/resumes/
+
+# ── Frontend ─────────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ── Logs / caches ────────────────────────────────────────────────────────────
+*.log
+*.pot
+*.pyc
+.cache/git push --force-with-lease -u origin main
+.pytest_cache/
+htmlcov/
+.coverage
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── AI model weights (downloaded at runtime) ─────────────────────────────────
+backend/models/
+*.bin
+*.safetensors
+*.gguf
